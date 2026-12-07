@@ -1,3 +1,17 @@
+# Cowlsly Labs — AI Agent Repository Reserve
+
+**STATUS: AVAILABLE / UNALLOCATED — INTENTIONALLY BLANK — KEEP ACTIVE**
+
+**Visibility:** PUBLIC — public-safe projects only
+
+This is a deliberately provisioned standby repository for authorised Cowlsly Labs AI agents. It is not an abandoned project, obsolete repository, or retirement candidate. Its empty development state is intentional.
+
+Use this reserve before creating another repository when a genuinely new MCP server, skill, integration, utility, automation, application or research project needs a dedicated home. First check existing projects for overlap, confirm this slot is still unallocated and choose the appropriate visibility. Do not archive or delete an unallocated reserve as part of cleanup.
+
+Read [READTHIS1ST.md](READTHIS1ST.md) and [AGENTS.md](AGENTS.md) before commissioning. Coordinate with the owner and other agents to avoid simultaneous allocation. Record the project, agent and date; rename and update the description when allocated. No new spending without owner approval. Never commit secrets or private material to a public repository.
+
+## Original commissioning requirements (preserved)
+
 Cowlsly Labs | New Project Repository Template
 
 Status: Unallocated / Awaiting Commissioning
